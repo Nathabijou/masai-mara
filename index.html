@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masai Mara National Reserve - Experience Africa's Greatest Wildlife Sanctuary</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Masai Mara</h1>
+                    <span class="tagline">National Reserve</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="pages/wildlife.html">Wildlife</a></li>
+                        <li><a href="pages/weather.html">Weather</a></li>
+                        <li><a href="pages/activities.html">Activities</a></li>
+                        <li><a href="pages/accommodation.html">Accommodation</a></li>
+                        <li><a href="pages/planning.html">Planning</a></li>
+                        <li><a href="pages/gallery.html">Gallery</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+
+<!-- Hero Carousel Section -->
+<section class="hero-carousel">
+    <div class="carousel-container">
+        <!-- Slide 1 - Using banner_zeb.jpg -->
+        <div class="carousel-slide active">
+            <div class="slide-background" style="background-image: url('images/banner_zeb.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content">
+                <div class="container">
+                    <h1>Experience Africa's Greatest Wildlife Sanctuary</h1>
+                    <p>Witness the Great Migration, encounter the Big Five, and immerse yourself in the heart of Kenya's most spectacular wilderness</p>
+                    <div class="slide-actions">
+                        <a href="pages/planning.html" class="button primary-button large">Plan Your Safari</a>
+                        <a href="pages/gallery.html" class="button secondary-button large">View Gallery</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 - Great Migration -->
+        <div class="carousel-slide">
+            <div class="slide-background" style="background-image: url('https://images.unsplash.com/photo-1564760055775-d63b17a55c44?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content">
+                <div class="container">
+                    <h1>Witness the Great Migration</h1>
+                    <p>Experience the world's most spectacular wildlife phenomenon as millions of wildebeest and zebras cross the Mara River</p>
+                    <div class="slide-actions">
+                        <a href="pages/activities.html" class="button primary-button large">Book Migration Tour</a>
+                        <a href="pages/contact.html" class="button secondary-button large">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 - Big Five -->
+        <div class="carousel-slide">
+            <div class="slide-background" style="background-image: url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content">
+                <div class="container">
+                    <h1>Meet the Big Five</h1>
+                    <p>Encounter Africa's most iconic wildlife including lions, leopards, elephants, buffalo, and rhinos in their natural habitat</p>
+                    <div class="slide-actions">
+                        <a href="pages/wildlife.html" class="button primary-button large">Discover Wildlife</a>
+                        <a href="pages/accommodation.html" class="button secondary-button large">View Lodges</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4 - Safari Adventure -->
+        <div class="carousel-slide">
+            <div class="slide-background" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content">
+                <div class="container">
+                    <h1>Soar Above the Savanna</h1>
+                    <p>Experience breathtaking aerial views of the Masai Mara with our exclusive hot air balloon safari adventures</p>
+                    <div class="slide-actions">
+                        <a href="pages/activities.html" class="button primary-button large">Book Balloon Safari</a>
+                        <a href="pages/weather.html" class="button secondary-button large">Best Times</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Navigation -->
+    <div class="carousel-nav">
+        <button class="nav-dot active" data-slide="0"></button>
+        <button class="nav-dot" data-slide="1"></button>
+        <button class="nav-dot" data-slide="2"></button>
+        <button class="nav-dot" data-slide="3"></button>
+    </div>
+
+    <!-- Carousel Arrows -->
+    <button class="carousel-arrow prev" onclick="changeSlide(-1)">❮</button>
+    <button class="carousel-arrow next" onclick="changeSlide(1)">❯</button>
+
+    <!-- Stats Overlay -->
+    <div class="hero-stats">
+        <div class="stat">
+            <span class="stat-number">95+</span>
+            <span class="stat-label">Mammal Species</span>
+        </div>
+        <div class="stat">
+            <span class="stat-number">570+</span>
+            <span class="stat-label">Bird Species</span>
+        </div>
+        <div class="stat">
+            <span class="stat-number">1,510</span>
+            <span class="stat-label">Square Kilometers</span>
+        </div>
+    </div>
+</section>
+    <!-- <section class="hero">
+        <div class="hero-content">
+            <h1>Experience Africa's Greatest Wildlife Sanctuary</h1>
+            <p class="hero-subtitle">Witness the Great Migration, encounter the Big Five, and immerse yourself in the heart of Kenya's most spectacular wilderness</p>
+            <div class="hero-actions">
+                <a href="pages/planning.html" class="button primary-button">Plan Your Safari</a>
+                <a href="pages/gallery.html" class="button secondary-button">View Gallery</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">95+</span>
+                <span class="stat-label">Mammal Species</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">570+</span>
+                <span class="stat-label">Bird Species</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">1,510</span>
+                <span class="stat-label">Square Kilometers</span>
+            </div>
+        </div>
+    </section> -->
+
+    <main>
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose Masai Mara?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🦁</div>
+                        <h3>The Big Five</h3>
+                        <p>Home to lions, leopards, elephants, buffalo, and rhinos. Experience close encounters with Africa's most iconic wildlife.</p>
+                        <a href="pages/wildlife.html" class="feature-link">Discover Wildlife →</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🦓</div>
+                        <h3>Great Migration</h3>
+                        <p>Witness over 1.5 million wildebeest and zebras crossing the Mara River in one of nature's greatest spectacles.</p>
+                        <a href="pages/activities.html" class="feature-link">Migration Tours →</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏕️</div>
+                        <h3>Premium Accommodation</h3>
+                        <p>From luxury safari lodges to authentic bush camps, find the perfect base for your African adventure.</p>
+                        <a href="pages/accommodation.html" class="feature-link">View Lodges →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience">
+            <div class="container">
+                <div class="experience-content">
+                    <div class="experience-text">
+                        <h2>An Unforgettable Safari Experience</h2>
+                        <p>The Masai Mara National Reserve spans 1,510 square kilometers of pristine wilderness in southwestern Kenya. This world-renowned sanctuary offers unparalleled wildlife viewing opportunities and cultural experiences with the Maasai people.</p>
+                        <ul class="experience-highlights">
+                            <li>✓ Year-round wildlife viewing</li>
+                            <li>✓ Professional safari guides</li>
+                            <li>✓ Cultural Maasai village visits</li>
+                            <li>✓ Hot air balloon safaris</li>
+                        </ul>
+                        <a href="pages/activities.html" class="button primary-button">Explore Activities</a>
+                    </div>
+                    <div class="experience-image">
+                        <img src="images/masai-mara-landscape.jpg" alt="Masai Mara landscape with acacia trees" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Time to Visit -->
+        <section class="visit-timing">
+            <div class="container">
+                <h2 class="section-title">Plan Your Perfect Visit</h2>
+                <div class="timing-grid">
+                    <div class="timing-card">
+                        <h3>Dry Season</h3>
+                        <p class="season-months">July - October</p>
+                        <p>Peak wildlife viewing season. Animals gather around water sources, making them easier to spot. Perfect for the Great Migration.</p>
+                        <span class="season-badge best">Best for Wildlife</span>
+                    </div>
+                    <div class="timing-card">
+                        <h3>Short Rains</h3>
+                        <p class="season-months">November - December</p>
+                        <p>Fewer crowds and lower prices. Good wildlife viewing with occasional refreshing showers and lush green landscapes.</p>
+                        <span class="season-badge good">Good Value</span>
+                    </div>
+                    <div class="timing-card">
+                        <h3>Long Rains</h3>
+                        <p class="season-months">March - May</p>
+                        <p>Calving season for many animals. Beautiful landscapes, bird watching at its peak, and the lowest accommodation rates.</p>
+                        <span class="season-badge budget">Budget Friendly</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Start Your Adventure?</h2>
+                    <p>Join thousands of travelers who have experienced the magic of Masai Mara. Let us help you plan the safari of a lifetime.</p>
+                    <div class="cta-actions">
+                        <a href="pages/contact.html" class="button primary-button large">Get in Touch</a>
+                        <a href="pages/planning.html" class="button secondary-button large">Planning Guide</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Masai Mara National Reserve</h4>
+                    <p>Experience Africa's greatest wildlife sanctuary in the heart of Kenya's most spectacular wilderness.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pages/wildlife.html">Wildlife</a></li>
+                        <li><a href="pages/activities.html">Activities</a></li>
+                        <li><a href="pages/accommodation.html">Accommodation</a></li>
+                        <li><a href="pages/planning.html">Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@masaimara-reserve.com</p>
+                    <p>Phone: +254 123 456 789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Masai Mara National Reserve. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Masai Mara National Reserve</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Masai Mara</h1>
+                    <span class="tagline">National Reserve</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="wildlife.html">Wildlife</a></li>
+                        <li><a href="weather.html">Weather</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="accommodation.html">Accommodation</a></li>
+                        <li><a href="planning.html">Planning</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Visual Journey Through Masai Mara</h1>
+            <p>Explore the breathtaking beauty of Africa's premier wildlife destination through stunning imagery</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- Gallery Filter -->
+        <section class="gallery-filter-section">
+            <div class="container">
+                <div class="gallery-filter">
+                    <button class="filter-button active" data-filter="all">All Photos</button>
+                    <button class="filter-button" data-filter="wildlife">Wildlife</button>
+                    <button class="filter-button" data-filter="landscapes">Landscapes</button>
+                    <button class="filter-button" data-filter="migration">Great Migration</button>
+                    <button class="filter-button" data-filter="culture">Maasai Culture</button>
+                    <button class="filter-button" data-filter="activities">Safari Activities</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Grid -->
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Wildlife Photos -->
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🦁</div>
+                        <div class="gallery-caption">
+                            <h3>African Lion Pride</h3>
+                            <p>Majestic lions resting in the golden savanna grasslands during the golden hour</p>
+                            <div class="gallery-meta">
+                                <span>📸 Wildlife Photography</span>
+                                <span>📍 Central Mara</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🐆</div>
+                        <div class="gallery-caption">
+                            <h3>Leopard in Acacia Tree</h3>
+                            <p>Solitary leopard camouflaged perfectly among the branches of an ancient acacia tree</p>
+                            <div class="gallery-meta">
+                                <span>📸 Wildlife Photography</span>
+                                <span>📍 Mara Triangle</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🦏</div>
+                        <div class="gallery-caption">
+                            <h3>Black Rhinoceros</h3>
+                            <p>Critically endangered black rhino grazing peacefully in the early morning mist</p>
+                            <div class="gallery-meta">
+                                <span>📸 Conservation Focus</span>
+                                <span>📍 Conservancy Area</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🐘</div>
+                        <div class="gallery-caption">
+                            <h3>Elephant Family</h3>
+                            <p>Multi-generational elephant herd crossing the savanna with babies protected in the center</p>
+                            <div class="gallery-meta">
+                                <span>📸 Family Moments</span>
+                                <span>📍 Musiara Marsh</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🦓</div>
+                        <div class="gallery-caption">
+                            <h3>Zebra Patterns</h3>
+                            <p>Close-up showing the unique stripe patterns that make each zebra individually identifiable</p>
+                            <div class="gallery-meta">
+                                <span>📸 Detail Photography</span>
+                                <span>📍 Talek Area</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wildlife">
+                        <div class="gallery-image">🦅</div>
+                        <div class="gallery-caption">
+                            <h3>Fish Eagle</h3>
+                            <p>Magnificent African fish eagle perched majestically along the Mara River banks</p>
+                            <div class="gallery-meta">
+                                <span>📸 Bird Photography</span>
+                                <span>📍 Mara River</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Migration Photos -->
+                    <div class="gallery-item" data-category="migration">
+                        <div class="gallery-image">🌊</div>
+                        <div class="gallery-caption">
+                            <h3>River Crossing Drama</h3>
+                            <p>Thousands of wildebeest brave the crocodile-infested Mara River during the Great Migration</p>
+                            <div class="gallery-meta">
+                                <span>📸 Migration Spectacle</span>
+                                <span>📍 Mara River Crossing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="migration">
+                        <div class="gallery-image">🏃‍♂️</div>
+                        <div class="gallery-caption">
+                            <h3>Migration Stampede</h3>
+                            <p>Dramatic dust clouds rise as hundreds of thousands of animals move across the plains</p>
+                            <div class="gallery-meta">
+                                <span>📸 Action Photography</span>
+                                <span>📍 Northern Mara</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="migration">
+                        <div class="gallery-image">🦓</div>
+                        <div class="gallery-caption">
+                            <h3>Zebra Migration Column</h3>
+                            <p>Endless columns of zebras following ancient migration routes across the Mara ecosystem</p>
+                            <div class="gallery-meta">
+                                <span>📸 Aerial Perspective</span>
+                                <span>📍 Central Plains</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Landscape Photos -->
+                    <div class="gallery-item" data-category="landscapes">
+                        <div class="gallery-image">🌅</div>
+                        <div class="gallery-caption">
+                            <h3>Mara Sunrise</h3>
+                            <p>Golden sunrise over the endless savanna plains with acacia trees silhouetted against the sky</p>
+                            <div class="gallery-meta">
+                                <span>📸 Landscape Photography</span>
+                                <span>📍 Lookout Hill</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="landscapes">
+                        <div class="gallery-image">🌳</div>
+                        <div class="gallery-caption">
+                            <h3>Ancient Baobab Tree</h3>
+                            <p>Iconic baobab tree standing sentinel over the African savanna for hundreds of years</p>
+                            <div class="gallery-meta">
+                                <span>📸 Landscape Photography</span>
+                                <span>📍 Eastern Mara</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="landscapes">
+                        <div class="gallery-image">⛈️</div>
+                        <div class="gallery-caption">
+                            <h3>Dramatic Storm Clouds</h3>
+                            <p>Spectacular storm clouds gathering over the vast plains during the rainy season</p>
+                            <div class="gallery-meta">
+                                <span>📸 Weather Photography</span>
+                                <span>📍 Mara Plains</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cultural Photos -->
+                    <div class="gallery-item" data-category="culture">
+                        <div class="gallery-image">👥</div>
+                        <div class="gallery-caption">
+                            <h3>Maasai Warriors</h3>
+                            <p>Traditional Maasai warriors in colorful shukas performing the famous jumping dance</p>
+                            <div class="gallery-meta">
+                                <span>📸 Cultural Photography</span>
+                                <span>📍 Local Village</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="culture">
+                        <div class="gallery-image">🏘️</div>
+                        <div class="gallery-caption">
+                            <h3>Traditional Manyatta</h3>
+                            <p>Authentic Maasai homestead showing traditional mud and dung construction techniques</p>
+                            <div class="gallery-meta">
+                                <span>📸 Architecture Photography</span>
+                                <span>📍 Maasai Village</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="culture">
+                        <div class="gallery-image">🎨</div>
+                        <div class="gallery-caption">
+                            <h3>Traditional Beadwork</h3>
+                            <p>Intricate Maasai beadwork showing traditional patterns and vibrant colors</p>
+                            <div class="gallery-meta">
+                                <span>📸 Craft Photography</span>
+                                <span>📍 Cultural Center</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity Photos -->
+                    <div class="gallery-item" data-category="activities">
+                        <div class="gallery-image">🎈</div>
+                        <div class="gallery-caption">
+                            <h3>Hot Air Balloon Safari</h3>
+                            <p>Colorful hot air balloon floating serenely over the Mara plains at dawn</p>
+                            <div class="gallery-meta">
+                                <span>📸 Adventure Photography</span>
+                                <span>📍 Central Mara</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="activities">
+                        <div class="gallery-image">🚙</div>
+                        <div class="gallery-caption">
+                            <h3>Safari Game Drive</h3>
+                            <p>Tourists enjoying close wildlife encounters from the safety of their safari vehicle</p>
+                            <div class="gallery-meta">
+                                <span>📸 Safari Experience</span>
+                                <span>📍 Game Drive Circuit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="activities">
+                        <div class="gallery-image">🏕️</div>
+                        <div class="gallery-caption">
+                            <h3>Bush Camping</h3>
+                            <p>Authentic bush camping experience under the African stars with campfire ambiance</p>
+                            <div class="gallery-meta">
+                                <span>📸 Night Photography</span>
+                                <span>📍 Mobile Camp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photography Tips Section -->
+        <section class="photography-tips">
+            <div class="container">
+                <h2 class="section-title">Photography Tips for Safari</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>📷 Camera Settings</h3>
+                        <ul>
+                            <li>Use telephoto lens (200-600mm)</li>
+                            <li>Shoot in RAW format</li>
+                            <li>Fast shutter speeds (1/500s+)</li>
+                            <li>Continuous autofocus mode</li>
+                            <li>Burst mode for action shots</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>⏰ Timing</h3>
+                        <ul>
+                            <li>Golden hour (sunrise/sunset)</li>
+                            <li>Overcast days for even lighting</li>
+                            <li>Early morning for active wildlife</li>
+                            <li>Patience for perfect moments</li>
+                            <li>Weather adds drama</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>🎯 Composition</h3>
+                        <ul>
+                            <li>Fill the frame with subject</li>
+                            <li>Focus on the eyes</li>
+                            <li>Capture animal behavior</li>
+                            <li>Include environmental context</li>
+                            <li>Look for unique angles</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>⚡ Equipment</h3>
+                        <ul>
+                            <li>Multiple batteries</li>
+                            <li>Extra memory cards</li>
+                            <li>Lens cleaning kit</li>
+                            <li>Bean bag for stability</li>
+                            <li>Protective camera bag</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Virtual Experience Section -->
+        <section class="virtual-experience">
+            <div class="container">
+                <h2 class="section-title">Virtual Mara Experience</h2>
+                <div class="virtual-grid">
+                    <div class="virtual-card">
+                        <h3>🌍 360° Virtual Tour</h3>
+                        <p>Experience the Masai Mara from home with our immersive 360-degree virtual tours of key locations.</p>
+                        <a href="#" class="virtual-link">Take Virtual Tour</a>
+                    </div>
+                    
+                    <div class="virtual-card">
+                        <h3>🎥 Live Safari Cams</h3>
+                        <p>Watch wildlife in real-time through our strategically placed cameras throughout the reserve.</p>
+                        <a href="#" class="virtual-link">Watch Live Cams</a>
+                    </div>
+                    
+                    <div class="virtual-card">
+                        <h3>🎧 Audio Guides</h3>
+                        <p>Listen to expert naturalist guides share fascinating stories about Mara's wildlife and ecosystems.</p>
+                        <a href="#" class="virtual-link">Listen to Guides</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Create Your Own Safari Memories</h2>
+                    <p>Join us in the Masai Mara and capture your own incredible wildlife moments that will last a lifetime.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="button primary-button large">Book Photography Safari</a>
+                        <a href="activities.html" class="button secondary-button large">View All Activities</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Masai Mara National Reserve</h4>
+                    <p>Experience Africa's greatest wildlife sanctuary in the heart of Kenya's most spectacular wilderness.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="wildlife.html">Wildlife</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="accommodation.html">Accommodation</a></li>
+                        <li><a href="planning.html">Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@masaimara-reserve.com</p>
+                    <p>Phone: +254 123 456 789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Masai Mara National Reserve. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery JavaScript -->
+    <script>
+        // Gallery filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-button');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    button.classList.add('active');
+
+                    const filterValue = button.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all') {
+                            item.style.display = 'block';
+                        } else {
+                            const itemCategory = item.getAttribute('data-category');
+                            if (itemCategory === filterValue) {
+                                item.style.display = 'block';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
